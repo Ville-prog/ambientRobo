@@ -29,7 +29,11 @@ app = FastAPI()
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["https://ambientrobo.vercel.app"],
+    allow_origins=[
+        "https://ambientrobo.space",
+        "https://www.ambientrobo.space",
+        "https://ambientrobo.vercel.app",  # remove once the old domain redirects
+    ],
     allow_methods=["*"],
     allow_headers=["*"],
 )

@@ -9,6 +9,8 @@
  * @author Ville Laaksoaho
  */
 
+const API_BASE = 'https://api.ambientrobo.space';
+
 const form = document.getElementById('prompt-form');
 const input = document.getElementById('prompt-input');
 const btn = document.getElementById('submit-btn');
@@ -38,7 +40,7 @@ function clearError() {
 async function initAudio() {
   if (strudelReady) return;
   await initStrudel({
-    prebake: () => fetch('https://ambientrobo-production.up.railway.app/samples-manifest')
+    prebake: () => fetch(`${API_BASE}/samples-manifest`)
       .then(r => r.json())
       .then(manifest => samples(manifest))
   });
@@ -69,7 +71,7 @@ form.addEventListener('submit', async (e) => {
   const newHistory = [...history, { role: 'user', content: prompt }];
 
   try {
-    const res = await fetch('https://ambientrobo-production.up.railway.app/generate', {
+    const res = await fetch(`${API_BASE}/generate`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ prompt, history, reasoning_effort: reasoningSelect.value }),

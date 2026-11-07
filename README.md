@@ -1,6 +1,6 @@
 # ambientRobo
 
-[![Live](https://img.shields.io/badge/live-ambientrobo.vercel.app-brightgreen)](https://ambientrobo.vercel.app)
+[![Live](https://img.shields.io/badge/live-ambientrobo.space-brightgreen)](https://ambientrobo.space)
 [![CI](https://github.com/Ville-prog/ambientRobo/actions/workflows/ci.yml/badge.svg)](https://github.com/Ville-prog/ambientRobo/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
@@ -12,7 +12,7 @@ Born from a love of ambient and techno music. Open source under the MIT License.
 
 ## Live demo
 
-[![demo](docs/pageDemo.gif)](https://ambientrobo.vercel.app)
+[![demo](docs/pageDemo.gif)](https://ambientrobo.space)
 
 ---
 
